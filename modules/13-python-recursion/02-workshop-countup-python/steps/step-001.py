@@ -1,0 +1,2 @@
+def countup(number):
+    pass

@@ -1,0 +1,19 @@
+from abc import ABC, abstractmethod
+
+class Product:
+    def __init__(self, name: str, price: float) -> None:
+        self.name = name
+        self.price = price
+
+    def __str__(self) -> str:
+        return f'{self.name} - ${self.price:.2f}'
+
+class DiscountStrategy(ABC):
+    @abstractmethod
+    def is_applicable(self, product: Product, user_tier: str) -> bool:
+        pass
+        
+    
+
+product = Product('Wireless Mouse', 50.0)
+print(product)
