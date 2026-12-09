@@ -17,7 +17,7 @@ A hands-on learning project based on Zed A. Shaw’s well-known Python book, *Le
 
 ## Learning Approach
 
-I work through the exercises in order, run my code, and record what I learn as I build my understanding of Python.
+This repository contains lessons and practice prompts for working through the book. I’m studying the topics and recording my progress here.
 
 ## Resources
 
@@ -26,9 +26,9 @@ I work through the exercises in order, run my code, and record what I learn as I
 
 ## Course Checklist
 
-The checklist and links to each lesson are below. I ticke off each lesson as I complete it.
+The checklist and links to each lesson are below. Tick a box as you complete a lesson.
 
-[- [ ] [Introduction](https://github.com/Martins-Fred/learn-python-the-hard-way/blob/main/lessons/intro/README.md)
+- [ ] [Introduction](https://github.com/Martins-Fred/learn-python-the-hard-way/blob/main/lessons/intro/README.md)
 - [ ] [Setup](https://github.com/Martins-Fred/learn-python-the-hard-way/blob/main/lessons/setup/README.md)
 - [ ] [Exercise 1: A good first program](https://github.com/Martins-Fred/learn-python-the-hard-way/blob/main/lessons/ex01/README.md)
 - [ ] [Exercise 2: Comments and Pound Characters](https://github.com/Martins-Fred/learn-python-the-hard-way/blob/main/lessons/ex02/README.md)
@@ -73,7 +73,7 @@ The checklist and links to each lesson are below. I ticke off each lesson as I c
 - [ ] [Exercise 41: Listening to speak Object Oriented](https://github.com/Martins-Fred/learn-python-the-hard-way/blob/main/lessons/ex41/README.md)
 - [ ] [Exercise 42: Is-a, has-a, Objects, and Classes](https://github.com/Martins-Fred/learn-python-the-hard-way/blob/main/lessons/ex42/README.md)
 - [ ] [Exercise 43: Gothons from Planet Percal #25](https://github.com/Martins-Fred/learn-python-the-hard-way/blob/main/lessons/ex43/README.md)
-- [ ] [Exercise 44: Inheritance vs Composition](https://https://github.com/Martins-Fred/learn-python-the-hard-way/blob/main/lessons/ex44/README.md)
+- [ ] [Exercise 44: Inheritance vs Composition](https://github.com/Martins-Fred/learn-python-the-hard-way/blob/main/lessons/ex44/README.md)
 - [ ] [Exercise 45: You make a Game](https://github.com/Martins-Fred/learn-python-the-hard-way/blob/main/lessons/ex45/README.md)
 - [ ] [Exercise 46: A project skeleton](https://github.com/Martins-Fred/learn-python-the-hard-way/blob/main/lessons/ex46/README.md)
 - [ ] [Exercise 47: Automated Testing](https://github.com/Martins-Fred/learn-python-the-hard-way/blob/main/lessons/ex47/README.md)
@@ -81,4 +81,4 @@ The checklist and links to each lesson are below. I ticke off each lesson as I c
 - [ ] [Exercise 49: Making Sentences](https://github.com/Martins-Fred/learn-python-the-hard-way/blob/main/lessons/ex49/README.md)
 - [ ] [Exercise 50: Your First Website](https://github.com/Martins-Fred/learn-python-the-hard-way/blob/main/lessons/ex50/README.md)
 - [ ] [Exercise 51: Getting Input from a Browser](https://github.com/Martins-Fred/learn-python-the-hard-way/blob/main/lessons/ex51/README.md)
-- [ ] [Exercise 52: The Start of your Web Game](https://github.com/Martins-Fred/learn-python-the-hard-way/blob/main/lessons/ex52/README.md)]
+- [ ] [Exercise 52: The Start of your Web Game](https://github.com/Martins-Fred/learn-python-the-hard-way/blob/main/lessons/ex52/README.md)
