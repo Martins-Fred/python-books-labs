@@ -14,11 +14,10 @@ A hands-on learning project based on Zed A. Shaw’s well-known Python book, *Le
 - Python
 - VS Code
 - Git & GitHub
-- AI tools as learning support
 
 ## Learning Approach
 
-I use AI tools as a learning partner for explanations, hints, and feedback. I work through the exercises myself, run my code, and use the feedback to help me understand and improve it.
+I work through the exercises in order, run my code, and record what I learn as I build my understanding of Python.
 
 ## Resources
 
