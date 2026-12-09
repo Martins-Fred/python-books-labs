@@ -1,1 +1,0 @@
-I changed the text in my second print() from "Day one" to "Day two". When I ran the program again, only the second line of output changed.
