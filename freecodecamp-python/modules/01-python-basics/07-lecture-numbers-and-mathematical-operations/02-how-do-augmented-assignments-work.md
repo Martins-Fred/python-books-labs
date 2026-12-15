@@ -1,0 +1,210 @@
+# How Do Augmented Assignments Work?
+
+[Website](https://www.freecodecamp.org/learn/python-v9/lecture-numbers-and-mathematical-operations/how-do-augmented-assignments-work) · [Original curriculum](https://github.com/freeCodeCamp/freeCodeCamp/blob/a496c1bb9d4e27a54ca69f544c613442c31ca912/curriculum/challenges/english/blocks/lecture-numbers-and-mathematical-operations/6839b3295323f563efc68f5c.md)
+
+# Lesson
+
+You have already used augmented assignment with strings. Now, let's look at how it works with numbers. Augmented assignment applies an operation and stores the result back in the same variable, all in one step.
+
+The basic syntax of an augmented assignment looks like this:
+
+```python
+variable <operator>= value
+```
+
+For numeric variables, this is a shorter way to write the following assignment:
+
+```python
+variable = variable <operator> value
+```
+
+For example, you can use augmented assignment to add `5` to an existing variable:
+
+```python
+my_var = 10
+my_var += 5
+
+print(my_var) # 15
+```
+
+And here is the same thing, but without augmented assignment:
+
+```python
+my_var = 10
+my_var = my_var + 5
+
+print(my_var) # 15
+```
+
+The advantage of augmented assignment is that it provides a concise and readable way to update a variable value without repeating the variable name. In turn, this reduces redundancy and potential errors that might arise from a typo or something similar.
+
+Arithmetic and bitwise operators have augmented assignment forms. We've looked at the addition assignment operator (`+=`), so let's look at others.
+
+- The subtraction assignment operator (`-=`) subtracts the right operand from the left variable and stores the difference in the left variable:
+
+```python
+count = 14
+count -= 3
+
+print(count) # 11
+```
+
+- The multiplication assignment operator (`*=`) multiplies the left variable by the right operand and stores the product back in the left variable:
+    
+
+```python
+product = 65
+product *= 7
+
+print(product) # 455
+```
+
+- The division assignment operator (`/=`) divides the left variable by the right and stores the result back in the left variable:
+    
+
+```python
+price = 100
+price /= 4
+
+print(price) # 25.0
+```
+
+- The floor division assignment operator (`//=`) floor‑divides the left variable by the right and stores the result back in the left variable:
+    
+
+```python
+total_pages = 23
+total_pages //= 5
+
+print(total_pages) # 4
+```
+
+- The modulo assignment operator (`%=`) computes the remainder of the left variable divided by the right and stores it back in the left variable:
+    
+
+```python
+bits = 35
+bits %= 2
+
+print(bits) # 1
+```
+
+- The exponentiation assignment operator (`**=`) raises the left variable to the power of the right and stores the result back in the left variable:
+    
+
+```python
+power = 2
+power **= 3
+
+print(power) # 8
+```
+
+# Knowledge checks
+
+## Prompt
+
+What is the main advantage of using augmented assignment operators?
+
+## Choices
+
+They convert numeric values to the same data type.
+
+### Explanation
+
+Think about how augmented assignments help avoid redundancy and reduce typing mistakes.
+
+---
+
+They update variables without requiring an initial value.
+
+### Explanation
+
+Think about how augmented assignments help avoid redundancy and reduce typing mistakes.
+
+---
+
+They update variables without repeating the variable name.
+
+---
+
+They perform calculations faster than regular assignment statements.
+
+### Explanation
+
+Think about how augmented assignments help avoid redundancy and reduce typing mistakes.
+
+## Video Solution
+
+3
+
+## Prompt
+
+Which statement is equivalent to `count -= 1`?
+
+## Choices
+
+`count = 1 - count`
+
+### Explanation
+
+Review how subtraction assignment updates a variable.
+
+---
+
+`count = -1`
+
+### Explanation
+
+Review how subtraction assignment updates a variable.
+
+---
+
+`count = count - 1`
+
+---
+
+`count == count - 1`
+
+### Explanation
+
+Review how subtraction assignment updates a variable.
+
+## Video Solution
+
+3
+
+## Prompt
+
+Which augmented assignment operator raises a variable to a power and stores the result back to that variable?
+
+## Choices
+
+`^=`
+
+### Explanation
+
+Think about the operator that uses the same symbol as the exponentiation operator.
+
+---
+
+`**=`
+
+---
+
+`*=`
+
+### Explanation
+
+Think about the operator that uses the same symbol as the exponentiation operator.
+
+---
+
+`^^=`
+
+### Explanation
+
+Think about the operator that uses the same symbol as the exponentiation operator.
+
+## Video Solution
+
+2

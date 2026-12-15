@@ -1,0 +1,196 @@
+# How Do You Format Numbers in an F-String?
+
+[Website](https://www.freecodecamp.org/learn/python-v9/lecture-numbers-and-mathematical-operations/how-do-you-format-numbers-in-an-f-string) · [Original curriculum](https://github.com/freeCodeCamp/freeCodeCamp/blob/a496c1bb9d4e27a54ca69f544c613442c31ca912/curriculum/challenges/english/blocks/lecture-numbers-and-mathematical-operations/6af196de6a069516a251eb48.md)
+
+# Lesson
+
+Sometimes a number is fine for your calculations but looks a bit unfinished when you print it. If you're showing a price, for example, `12.50` may feel more natural than `12.5`.
+
+An f-string lets you control how a number looks when displayed, without changing the original value, so you can keep using it in calculations.
+
+## How Format Specifications Work
+
+The expression `f"{value:.2f}"` displays `value` with exactly two digits after the decimal point.
+
+Inside the braces, each character has a specific role:
+
+- The colon `:` introduces the format specification
+- `.2` selects two decimal places
+- `f` selects fixed-point presentation, which displays the number in decimal notation.
+
+That means `print(f"{12.5:.2f}")` produces `12.50`, while still leaving the initial value unchanged:
+
+```py
+value = 12.5
+
+print(f"{value:.2f}") # 12.50
+print(value) # 12.5
+```
+
+The output shows `12.50` because the `.2f` format specification always displays two decimal places, so Python pads the result with a trailing zero. The value stored in `value` is still `12.5`.
+
+
+On the other hand, formatting a value like `12.3456` with `.2f` produces `12.35`, because the number must be rounded for display:
+
+```py
+value = 12.3456
+
+print(f"{value:.2f}") # 12.35
+print(value) # 12.3456
+```
+
+## Formatting with an F-String Produces a String
+
+An f-string produces a string:
+
+```py
+value = 12.3456
+display = f"{value:.2f}"
+
+print(display) # 12.35
+print(value) # 12.3456
+
+print(type(display)) # <class 'str'>
+print(type(value)) # <class 'float'>
+```
+
+This means you can save the resulting string separately and still use the original number in calculations.
+
+## How `round()` Differs from F-String Formatting
+
+An expression like `round(value, 2)` gives you a numeric result you can use in further calculations.
+
+Printing that result uses Python's usual number display, so trailing zeros are not guaranteed:
+
+```py
+value = 12.5
+
+rounded_value = round(value, 2)
+formatted_value = f"{value:.2f}"
+
+print(rounded_value) # 12.5
+print(formatted_value) # 12.50
+```
+
+## Formatting Doesn't Change the Underlying Value
+
+As you saw earlier, some decimal numbers like `0.1` and `0.2` can only be approximated as floats. Therefore, their sum can look a little surprising when printed directly:
+
+```py
+total = 0.1 + 0.2
+
+print(total) # 0.30000000000000004
+print(f"{total:.2f}") # 0.30
+```
+
+As you can see, the f-string rounds the sum for display. Any calculation that uses `total` still uses the same floating-point value.
+
+# Knowledge checks
+
+## Prompt
+
+What is the key difference between using `round(value, 2)` and `f"{value:.2f}"`?
+
+## Choices
+
+`round()` returns a numeric value, while the f-string returns a string.
+
+---
+
+`round()` returns a string, while the f-string returns a float.
+
+### Explanation
+
+Look out for which one gives you a value you can keep calculating with.
+
+---
+
+Both return strings but display trailing zeros differently.
+
+### Explanation
+
+Look out for which one gives you a value you can keep calculating with.
+
+---
+
+Both return floats and always preserve trailing zeros.
+
+### Explanation
+
+Look out for which one gives you a value you can keep calculating with.
+
+## Video Solution
+
+1
+
+## Prompt
+
+Why does `print(f"{0.1 + 0.2:.2f}")` display `0.30` while `print(0.1 + 0.2)` shows a long decimal?
+
+## Choices
+
+The f-string permanently changes the stored value to an exact decimal.
+
+### Explanation
+
+Focus on whether formatting affects the stored value or only the printed output.
+
+---
+
+The f-string converts floats into integers before printing them.
+
+### Explanation
+
+Focus on whether formatting affects the stored value or only the printed output.
+
+---
+
+The f-string rounds the sum only for display, leaving the value unchanged.
+
+---
+
+The f-string removes floating-point errors from all future calculations.
+
+### Explanation
+
+Focus on whether formatting affects the stored value or only the printed output.
+
+## Video Solution
+
+3
+
+## Prompt
+
+What does the expression `f"{value:.2f}"` do when formatting a number?
+
+## Choices
+
+Displays the value with exactly two digits after the decimal point.
+
+---
+
+Rounds the value to the nearest whole number for display.
+
+### Explanation
+
+Focus on what the `.2` and `f` inside the braces each control.
+
+---
+
+Converts the value into a scientific notation string.
+
+### Explanation
+
+Focus on what the `.2` and `f` inside the braces each control.
+
+---
+
+Removes all decimal places and shows only the integer part.
+
+### Explanation
+
+Focus on what the `.2` and `f` inside the braces each control.
+
+## Video Solution
+
+1

@@ -1,0 +1,3 @@
+class MusicalInstrument:
+    
+    pass
