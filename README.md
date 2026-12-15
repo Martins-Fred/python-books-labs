@@ -1,2 +1,3 @@
 # python-books-labs
-Python books, courses and practical exercises.
+
+My Python exercises from books and courses.
